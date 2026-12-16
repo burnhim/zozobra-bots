@@ -15,3 +15,7 @@ Public Q&A chatbots for burnzozobra.com, produced by the Kiwanis Club of Santa F
 | Vendor Site Maps (all events; add #dia, #nye, #july4 or #zozobra) | vendor-maps.html |
 
 Each file is served by GitHub Pages at https://burnhim.github.io/zozobra-bots/<file> and loaded by the pop-up buttons on burnzozobra.com. Editing a file here updates the bot on the site; the addresses never change.
+
+## knowledge/
+
+Plain copies of the chatbot answers, read by the Kiwanis events WhatsApp agent at (505) 590-2724. When an answer changes in a chatbot, change it here too.
